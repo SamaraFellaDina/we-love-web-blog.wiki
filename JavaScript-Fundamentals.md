@@ -20,3 +20,8 @@ In deze blog ga ik kijken naar de verschillende [`Js fundamentals`](https://java
 ```
 * Je kan een `type` en `language` atribuut gebruiken, maar dat is niet per se noodzakelijk. 
 
+# [Code structure](https://javascript.info/structure)
+# [Variables](https://javascript.info/variables)
+# [Objects](https://javascript.info/object-basics)
+# [Type conversions](https://javascript.info/type-conversions)
+# [Basic operators, maths](https://javascript.info/operators)
