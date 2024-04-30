@@ -1,6 +1,6 @@
 In deze blog ga ik kijken naar de verschillende [`Js fundamentals`](https://javascript.info/). Ik ga hier naar de belangrijke punten kijken die via deze bron word gegeven.
 
-# `hello, world!`
+# [`hello, world!`](https://javascript.info/hello-world)
 * Je kan een `<script>` invoegen in een `html` bestand, alleen is het beter om dit in een apart bestand te doen wanneer je een website aan het bouwen bent. Zo hou je goede orde in je code 
 * Dit stukje code (hieronder) zorgt dat deze melding meteen naar boven komt wanneer je de browser opstart.
 ```html
