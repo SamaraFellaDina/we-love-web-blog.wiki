@@ -18,4 +18,5 @@ In deze blog ga ik kijken naar de verschillende [`Js fundamentals`](https://java
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.11/lodash.js">
 </script>
 ```
+* Je kan een `type` en `language` atribuut gebruiken, maar dat is niet per se noodzakelijk. 
 
