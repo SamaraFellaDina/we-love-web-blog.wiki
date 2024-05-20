@@ -1,3 +1,6 @@
+
+![image](https://github.com/SamaraFellaDina/we-love-web-blog/assets/144009778/958058d6-c867-46d8-abbf-1c84b4f53dd9)
+
 Julia Miocene is een code creator die specialiseerd in het maken van geanimeerde code en speelt hier veel mee. In haar presentatie laat ze een aantal voorbeelden zien waaraan ze heeft gewerkt. Mijn eerste impressie was dat ik het er zelf nogal gecompliceerd uit vond zien, aangezien ik veel met After Effects heb gewerkt wat heel erg anders werkt.
 
 # Wie is Julia Miocene?
