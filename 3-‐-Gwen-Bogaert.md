@@ -1,3 +1,5 @@
+![](https://www.datocms-assets.com/49149/1671013808-group757.jpg?fm=webp)
+
 Gwen Bogaert werkt bij [antinomy studio](https://antinomy.studio), waarbij ze wat van haar werk heeft gepresenteert. Hierbij heeft ze wat van haar eigen ervaring en werkwijze vertelt. 
 
 * tech stack: Terugvallen io verschillende applicaties
