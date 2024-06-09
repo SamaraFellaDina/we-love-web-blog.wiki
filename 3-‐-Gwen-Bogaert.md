@@ -12,3 +12,4 @@ Gwen Bogaert werkt bij [antinomy studio](https://antinomy.studio), waarbij ze wa
 
 
 ## Preformance
+Zorg dat de preformance altijd op gemiddelde wachttijd blijft, de reactie van mensen zullen niet veranderen. Pas je dus aan op de verwachtingen van anderen. 
